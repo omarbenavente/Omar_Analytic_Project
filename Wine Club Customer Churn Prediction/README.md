@@ -129,6 +129,6 @@ Models are designed to run on the **1st day of each month** against currently ac
 │   ├── COA_2_Python_Churn.ipynb
 │   ├── COA_3a_combine_data_for_models.ipynb
 │   └── COA_3b_models.ipynb
-├── reports/
+├── Report/
 │   └── Team_2_Final_Report.pdf        # Full Georgia Tech MGT 6748 Practicum Report
 └── README.md
