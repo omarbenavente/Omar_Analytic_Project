@@ -124,15 +124,11 @@ Models are designed to run on the **1st day of each month** against currently ac
 ```text
 ├── data/
 │   └── README.md                      # Schema documentation (raw client data excluded under NDA)
-├── notebooks/
-│   ├── 01_membership_merging_and_eda.ipynb
-│   ├── 02_coa1_pca_and_dormancy_analysis.ipynb
-│   ├── 03_coa2_rfm_classification.ipynb
-│   └── 04_coa3_lead_time_forecasting_and_mccv.ipynb
-├── src/
-│   ├── preprocessing.py               # Chronological membership merging & order cleaning
-│   ├── feature_engineering.py         # Reference-date anchoring & seasonal ratio bins
-│   └── train_evaluate.py              # RandomSearchCV, MCCV stability & risk tiering
+├── notebook/
+│   ├── COA_1_churn_pca.py
+│   ├── COA_2_Python_Churn.ipynb
+│   ├── COA_3a_combine_data_for_models.ipynb
+│   └── COA_3b_models.ipynb
 ├── reports/
 │   └── Team_2_Final_Report.pdf        # Full Georgia Tech MGT 6748 Practicum Report
 └── README.md
