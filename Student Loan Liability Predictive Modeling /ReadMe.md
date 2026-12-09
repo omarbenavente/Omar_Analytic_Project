@@ -104,6 +104,6 @@ To isolate the incremental effect of parental resources and financial aid on stu
 │   ├── Collecting and Wrangling Data(Python).ipynb    # Obtaining the raw data using sqlite from the helper function (helper_functions.py)
 │   ├── helper_functions.py      # Uses the sqlite functions
 │   └── Predict Student Dependency on Parent's income (R).ipynb    # Runs the overall Exploratory Data Analysis, models, and Lasso Regression
-├── reports/
+├── report/
 │   └── ISYE_6414_Final_Report.pdf  # Full Georgia Tech ISYE 6414 Regression Analysis Report
 └── README.md
